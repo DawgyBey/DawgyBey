@@ -1,4 +1,4 @@
-```html
+
 <div align="center">
 
 # SULAV NEPAL
@@ -19,6 +19,14 @@ Building software, exploring AI, and turning ideas into reality.
 
 ---
 
+## ABOUT
+
+I'm a Computer Science and AI student interested in software development, artificial intelligence, and building products that solve real-world problems.
+
+I enjoy experimenting with new technologies, learning by building, and turning concepts into functional applications.
+
+---
+
 ## SELECTED PROJECTS
 
 <table>
@@ -27,18 +35,18 @@ Building software, exploring AI, and turning ideas into reality.
 
 ### INCANTO
 
-An experimental project focused on building a distinctive digital experience with modern web technologies.
+An experimental project focused on creating a distinctive digital experience through modern web technologies.
 
-**Stack:** Add your actual technologies here.
+**Technologies:** To be updated.
 
 </td>
 <td width="50%" valign="top">
 
 ### WINGCO
 
-An AI-powered writing assistant that transforms unprofessional or frustrated messages into clear, polished, professional communication while preserving the original intent.
+An AI-powered writing assistant that transforms frustrated or unprofessional messages into clear, polished communication while preserving the original intent.
 
-**Stack:** React · Node.js · Groq AI · Express
+**Technologies:** React · Node.js · Express · Groq AI
 
 </td>
 </tr>
@@ -48,18 +56,18 @@ An AI-powered writing assistant that transforms unprofessional or frustrated mes
 
 ### ISITSARCASM
 
-A project exploring AI-powered interpretation of language, sarcasm, and conversational context.
+An AI-powered experiment exploring sarcasm detection, language interpretation, and conversational context.
 
-**Stack:** Add your actual technologies here.
+**Technologies:** To be updated.
 
 </td>
 <td width="50%" valign="top">
 
 ### LAXSHOBA
 
-A real-world e-commerce platform built for a clothing business, featuring product discovery, customer accounts, and streamlined ordering.
+A real-world e-commerce platform developed for a clothing business, featuring product discovery, customer accounts, and streamlined ordering.
 
-**Stack:** React · Node.js · Express · MongoDB
+**Technologies:** React · Node.js · Express · MongoDB
 
 </td>
 </tr>
@@ -67,42 +75,48 @@ A real-world e-commerce platform built for a clothing business, featuring produc
 
 ---
 
-## TECHNOLOGIES
+## TECH STACK
 
 **Languages**
 
-Python · C++ · JavaScript
+<img src="https://skillicons.dev/icons?i=python,cpp,js" />
 
 **Frontend**
 
-React · Next.js · HTML · CSS
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css" />
 
-**Backend**
+**Backend & Database**
 
-Node.js · Express
-
-**Database**
-
-MongoDB · PostgreSQL
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres" />
 
 **Tools & Environment**
 
-Git · GitHub · Linux · VS Code
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
+
+---
+
+## GITHUB STATISTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DawgyBey&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7DF9FF&icon_color=7DF9FF&text_color=C9D1D9" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DawgyBey&layout=compact&hide_border=true&bg_color=0D1117&title_color=7DF9FF&text_color=C9D1D9" />
+
+<br><br>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=DawgyBey&hide_border=true&background=0D1117&ring=7DF9FF&fire=7DF9FF&currStreakLabel=7DF9FF&sideLabels=C9D1D9&dates=777777" />
+
+</div>
 
 ---
 
 <div align="center">
 
-## GITHUB ACTIVITY
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DawgyBey&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7DF9FF&icon_color=7DF9FF&text_color=C9D1D9" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DawgyBey&layout=compact&hide_border=true&bg_color=0D1117&title_color=7DF9FF&text_color=C9D1D9" />
-
-<br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=DawgyBey&hide_border=true&background=0D1117&ring=7DF9FF&fire=7DF9FF&currStreakLabel=7DF9FF&sideLabels=C9D1D9&dates=777777" />
+<img src="https://komarev.com/ghpvc/?username=DawgyBey&style=flat-square&color=0D1117&label=PROFILE+VIEWS" />
 
 <br><br>
 
-<img src="https://komarev.com/ghp
+**Always learning. Always building.**
+
+</div>
