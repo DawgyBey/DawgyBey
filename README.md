@@ -95,25 +95,15 @@ A real-world e-commerce platform developed for a clothing business, featuring pr
 
 ---
 
-## GITHUB STATISTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DawgyBey&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7DF9FF&icon_color=7DF9FF&text_color=C9D1D9" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DawgyBey&layout=compact&hide_border=true&bg_color=0D1117&title_color=7DF9FF&text_color=C9D1D9" />
-
-<br><br>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=DawgyBey&hide_border=true&background=0D1117&ring=7DF9FF&fire=7DF9FF&currStreakLabel=7DF9FF&sideLabels=C9D1D9&dates=777777" />
-
-</div>
-
 ---
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=DawgyBey&style=flat-square&color=0D1117&label=PROFILE+VIEWS" />
+## GITHUB STATISTICS
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DawgyBey&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7DF9FF&icon_color=7DF9FF&text_color=C9D1D9" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DawgyBey&layout=compact&hide_border=true&bg_color=0D1117&title_color=7DF9FF&text_color=C9D1D9" />
 
 <br><br>
 
